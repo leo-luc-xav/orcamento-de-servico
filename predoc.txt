@@ -1,0 +1,6 @@
+Data: 16/07/2026
+Valor: 1700.00
+Descrição: Serviço de empreitada para: serviço de alvenaria para refazer parte de embolso da estrutura do telhado da escola e alinhamento das telhas.
+Nome Escola: EM Rosa Bettiato Záttera
+Endereço: R. Santo Apiano, 247 - Irajá
+Numero Nota: 31
